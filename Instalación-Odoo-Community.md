@@ -67,6 +67,7 @@ sudo su - odoo -s /bin/bash
 git clone https://www.github.com/odoo/odoo --depth 1 --branch 13.0 --single-branch . 
 exit
 ```
+Nota: Reemplazar `--branch 13.0` por el número de la versión de Odoo que se desee instalar.
 ```
 cd /opt/odoo
 sudo pip3 install -r requirements.txt
