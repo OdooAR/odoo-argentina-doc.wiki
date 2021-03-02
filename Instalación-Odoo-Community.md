@@ -40,3 +40,34 @@ sudo wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wk
 sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
 sudo apt install -f
 ```
+
+## PostgreSQL
+
+```
+sudo adduser --system --home=/opt/odoo --group odoo
+```
+```
+sudo apt-get install postgresql
+```
+```
+sudo su postgres
+createuser --createdb --username postgres --no-createrole --no-superuser --pwprompt odoo
+psql
+ALTER USER odoo WITH SUPERUSER;
+\q
+exit
+```
+
+## Odoo
+
+```
+sudo su - odoo -s /bin/bash
+```
+```
+git clone https://www.github.com/odoo/odoo --depth 1 --branch 13.0 --single-branch . 
+exit
+```
+```
+cd /opt/odoo
+sudo pip3 install -r requirements.txt
+```
