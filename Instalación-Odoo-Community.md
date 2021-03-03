@@ -1,3 +1,5 @@
+# Instalación de Odoo Community
+
 ## Dependencias
 
 ### Instalación de pip3
@@ -71,4 +73,31 @@ Nota: Reemplazar `--branch 13.0` por el número de la versión de Odoo que se de
 ```
 cd /opt/odoo
 sudo pip3 install -r requirements.txt
+```
+
+## Archivo de Configuración Odoo
+
+```
+sudo mkdir /var/log/odoo
+sudo chown odoo:root /var/log/odoo
+sudo cp /opt/odoo/debian/odoo.conf /etc/odoo.conf
+```
+
+Editar el Archivo `/etc/odoo.conf`:
+
+```
+[options]
+; This is the password that allows database operations:
+; admin_passwd = admin
+db_host = False
+db_port = False
+db_user = False
+db_password = False
+addons_path = /opt/odoo/addons
+logfile = /var/log/odoo/odoo.log
+```
+
+```
+sudo chown odoo: /etc/odoo.conf
+sudo chmod 640 /etc/odoo.conf
 ```
