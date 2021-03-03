@@ -1,5 +1,15 @@
 # Localización Argentina Odoo
 ## Documentación
+
+### Odoo
+
+#### Sistema
+* [Instalación Odoo Community](https://github.com/OdooAR/odoo-argentina/wiki/Instalaci%C3%B3n-Odoo-Community)
+* [Instalación de un Módulo de Odoo](https://github.com/OdooAR/odoo-argentina/wiki/Instalaci%C3%B3n-de-un-M%C3%B3dulo)
+
+#### Factura Electrónica
+* [QR en Factura Electrónica](https://github.com/OdooAR/odoo-argentina/wiki/QR-en-Factura-Electr%C3%B3nica)
+
 ### Reportar un problema
 Para reportar problemas en la instalación de la Localización se pide crear un Issue en el repositorio presente. Recomendamos seguir la siguiente plantilla al momento de reportar errores:
 
