@@ -8,6 +8,7 @@
 * [Instalación de un Módulo de Odoo](https://github.com/OdooAR/odoo-argentina/wiki/Instalaci%C3%B3n-de-un-M%C3%B3dulo)
 
 #### Factura Electrónica
+* [Factura Electrónica](https://github.com/OdooAR/odoo-argentina/wiki/Factura-Electr%C3%B3nica)
 * [QR en Factura Electrónica](https://github.com/OdooAR/odoo-argentina/wiki/QR-en-Factura-Electr%C3%B3nica)
 
 #### Website
