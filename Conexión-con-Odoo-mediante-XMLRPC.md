@@ -21,3 +21,31 @@ common.version()
 ```python
 uid = common.authenticate(db, username, pwd, {})
 ```
+
+### Search
+
+```python
+models = xmlrpclib.ServerProxy('{}/xmlrpc/2/object'.format(url))
+partner_id = models.execute_kw(db, uid, pwd, 'res.partner', 'search', [[('is_company', '=', True)]])
+```
+
+### Write
+
+```python
+models = xmlrpclib.ServerProxy('{}/xmlrpc/2/object'.format(url))
+partner_id = models.execute_kw(db, uid, pwd, 'res.partner', 'write', [[id], vals])
+```
+
+### Create
+
+```python
+models = xmlrpclib.ServerProxy('{}/xmlrpc/2/object'.format(url))
+partner_id = models.execute_kw(db, uid, pwd, 'res.partner', 'create', [vals])
+```
+
+### Unlink
+
+```python
+models = xmlrpclib.ServerProxy('{}/xmlrpc/2/object'.format(url))
+partner_id = models.execute_kw(db, uid, pwd, 'res.partner', 'unlink', [[id]])
+```
