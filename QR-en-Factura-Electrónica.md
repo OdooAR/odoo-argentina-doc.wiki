@@ -2,8 +2,8 @@ Mediante una disposición el Código de Barras del CAE quedó en desuso a favor 
 
 ## Para Localización de AdHoc
 
-Actualizar los repositorios de Adhoc  
-Mediante git pull
+Actualizar los siguientes repositorios de Adhoc mediante git pull
+
 https://github.com/ingadhoc/odoo-argentina/
 https://github.com/ingadhoc/argentina-reporting
 
