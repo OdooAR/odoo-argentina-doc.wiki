@@ -44,4 +44,25 @@ sudo ln -s /etc/nginx/sites-available/odoo odoo
 sudo service nginx reload
 ```
 
-## 
+## Optimización con GZIP
+
+```
+cd /etc/nginx/nginx.conf
+```
+
+Editar el archivo dentro del fragmento `http`:
+
+```
+gzip on;
+gzip_disable "msie6";
+gzip_vary on;
+gzip_proxied any;
+gzip_comp_level 6;
+gzip_buffers 16 8k;
+gzip_http_version 1.1;
+gzip_types text/plain text/css application/json application/javascript text/xml
+application/xml application/xml+rss text/javascript image/x-icon image/bmp
+image/png image/jpg image/jpeg image/gif;
+```
+
+Reiniciar el service de nginx
