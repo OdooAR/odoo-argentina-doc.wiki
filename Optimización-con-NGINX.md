@@ -34,7 +34,7 @@ server {
 }
 ```
 
-Guardar el Archivo
+Reemplazar `127.0.0.1:8069` por el dominio del server. Guardar el Archivo.
 
 ## Crear link simbólico
 
@@ -43,3 +43,5 @@ cd /etc/nginx/sites-enabled
 sudo ln -s /etc/nginx/sites-available/odoo odoo
 sudo service nginx reload
 ```
+
+## 
