@@ -1,6 +1,7 @@
 #### Sistema
 * [Instalación Odoo Community](https://github.com/OdooAR/odoo-argentina/wiki/Instalaci%C3%B3n-Odoo-Community)
 * [Instalación de un Módulo de Odoo](https://github.com/OdooAR/odoo-argentina/wiki/Instalaci%C3%B3n-de-un-M%C3%B3dulo)
+* [Optimización NGINX](https://github.com/OdooAR/odoo-argentina/wiki/Optimizaci%C3%B3n-con-NGINX)
 
 #### Factura Electrónica
 * [Factura Electrónica](https://github.com/OdooAR/odoo-argentina/wiki/Factura-Electr%C3%B3nica)
