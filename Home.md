@@ -15,6 +15,9 @@
 #### Website
 * [MultiSitio](https://github.com/OdooAR/odoo-argentina/wiki/MultiSitio)
 
+#### Reportes
+* [Reportes Aeroo](https://github.com/OdooAR/odoo-argentina/wiki/Reportes-Aeroo)
+
 #### Conexión Externa
 * [Odoo API](https://github.com/OdooAR/odoo-argentina/wiki/Conexi%C3%B3n-con-Odoo-mediante-API)
 * [XMLRPC](https://github.com/OdooAR/odoo-argentina/wiki/Conexi%C3%B3n-con-Odoo-mediante-XMLRPC)
