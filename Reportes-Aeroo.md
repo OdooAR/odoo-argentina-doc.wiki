@@ -1,5 +1,7 @@
 # Reportes Aeroo
 
+Los reportes Aeroo se utilizan como dependencia para la creación de reportes en ciertos módulos, como recibos y localización. Se utilizaban mucho en la localización de la versión 12 hacia atrás pero incluso en versiones actuales se lo suele ver en módulos de extensión. Para que el módulo de Odoo funcione hace falta dar de alta el servicio en el servidor de la siguiente manera:
+
 ## Dependencias
 
 ```
