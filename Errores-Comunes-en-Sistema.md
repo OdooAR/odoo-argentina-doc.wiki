@@ -13,3 +13,26 @@ Luego se matan esos procesos y se libera el espacio. XXXX es el id del proceso:
 ```
 sudo kill -9 XXXX
 ```
+
+## Odoo no levanta al instalar (importError: No module named)
+
+Si al ejecutar `sudo -Hu odoo ./odoo-bin` para probar el sistema recién instalado obtenemos el siguiente error:
+
+```
+importError: No module named xxx
+```
+
+Donde xxx es el nombre del módulo con error en cuestión. Buscar la documentación del módulo de Python llamado xxx ya que no se encuentra instalado en el sistema. Por lo general hay que ejecutar lo siguiente:
+
+```
+sudo pip install xxx
+```
+
+O con Python 3:
+
+```
+sudo pip3 install xxx
+```
+
+De todas formas, es recomendable buscar la documentación del módulo ya que a veces requieren dependencias del sistema operativo para instalarse correctamente.
+
