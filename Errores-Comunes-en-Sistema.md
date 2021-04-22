@@ -36,3 +36,18 @@ sudo pip3 install xxx
 
 De todas formas, es recomendable buscar la documentación del módulo ya que a veces requieren dependencias del sistema operativo para instalarse correctamente.
 
+## Error de Sincronización en Hora / Fecha
+
+Si se presentan errores en la escritura de fechas o comparación de las mismas puede deberse a que está configurado otro uso horario. Para verificar ejecutar en el servidor:
+
+```
+date
+```
+
+En caso de que no sea correcto ejecutar lo siguiente:
+
+```
+timedatectl set-timezone 'America/Argentina/Buenos_Aires'
+```
+
+Comprobar que la hora esté correcta ejecutando `date` nuevamente
