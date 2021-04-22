@@ -38,7 +38,7 @@ De todas formas, es recomendable buscar la documentación del módulo ya que a v
 
 ## Error de Sincronización en Hora / Fecha
 
-Si se presentan errores en la escritura de fechas o comparación de las mismas puede deberse a que está configurado otro uso horario. Para verificar ejecutar en el servidor:
+Si se presentan errores en la escritura de fechas o comparación de las mismas puede deberse a que está configurado otro huso horario. Para verificar ejecutar en el servidor:
 
 ```
 date
