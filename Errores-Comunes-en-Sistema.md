@@ -51,3 +51,18 @@ timedatectl set-timezone 'America/Argentina/Buenos_Aires'
 ```
 
 Comprobar que la hora esté correcta ejecutando `date` nuevamente
+
+## Reporte no imprime Código de Barras / QR
+
+En muchas versiones OnPremise se encuentra desactualizado el reportlab al generar la instalación, lo cual produce errores en las fuentes que generan los códigos como el siguiente:
+
+```
+RenderPMError: Can't setFont(Times-Roman) missing the T1 files?
+Originally <type 'exceptions.TypeError'>: makeT1Font() argument 2 must be string, not None
+```
+
+Para corregirlo ejecutamos lo siguiente:
+
+```
+sudo pip3 install reportlab --upgrade
+```
