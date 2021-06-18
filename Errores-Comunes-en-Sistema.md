@@ -66,3 +66,11 @@ Para corregirlo ejecutamos lo siguiente:
 ```
 sudo pip3 install reportlab --upgrade
 ```
+
+## Crear campo en res.partner o res.users
+
+Muchas veces existen dificultades para crear un nuevo campo en el modelo res.partner o en el res.users debido a como funciona la base de Odoo. Lo ideal es reiniciar al server (con el service) al mismo tiempo que se actualiza el módulo donde se dan de alta los campos. Aun asi, eso puede no ser suficiente y deberemos reiniciarlo por línea de comando:
+
+```
+sudo -Hu odoo ./odoo-bin -c /etc/odoo.conf -d <database> -u <module_name>
+```
