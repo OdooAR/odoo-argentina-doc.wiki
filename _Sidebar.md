@@ -6,7 +6,7 @@
 * [Optimización PostgreSQL](https://github.com/OdooAR/odoo-argentina-doc/wiki/Optimizaci%C3%B3n-PostgreSQL)
 * [Solución a Errores Comunes](https://github.com/OdooAR/odoo-argentina/wiki/Errores-Comunes-en-Sistema)
 
-#### Factura Electrónica
+#### Localización Argentina / Factura Electrónica
 * [Factura Electrónica](https://github.com/OdooAR/odoo-argentina/wiki/Factura-Electr%C3%B3nica)
 * [QR en Factura Electrónica](https://github.com/OdooAR/odoo-argentina/wiki/QR-en-Factura-Electr%C3%B3nica)
 
