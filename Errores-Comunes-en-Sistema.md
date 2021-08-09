@@ -74,3 +74,13 @@ Muchas veces existen dificultades para crear un nuevo campo en el modelo res.par
 ```
 sudo -Hu odoo ./odoo-bin -c /etc/odoo.conf -d <database> -u <module_name>
 ```
+
+## Error "The server is busy right now"
+
+Si al instalar, actualizar o desinstalar un módulo nos sale el siguiente mensaje:
+
+```
+The server is busy right now, module operations are not possible at this time, please try again later. 
+```
+
+Se debe a que una acción planificada está ejecutándose al mismo tiempo. Lo ideal es esperar unos minutos, si el problema persiste o es muy recurrente, lo ideal será revisar las acciones planificadas en busca de una muy pesada o que se ejecute con intervalos cortos de tiempo (como 1 o 2 minutos).
