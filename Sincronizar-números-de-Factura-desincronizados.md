@@ -1,4 +1,4 @@
-# Sincronizar números de Factura desincronizados
+# Sincronizar números de Factura desincronizados entre Odoo y AFIP
 
 Por diversos errores entre ambos sistemas, hay veces que se han reportado casos de desincronización entre el número de la factura de Odoo y el número de factura que se genera en AFIP. En caso de experimentar períodos donde algunas facturas no tienen el número correcto, puede usarse el siguiente script de Python. Reversión del script original de Gustavo Orrillo:
 
