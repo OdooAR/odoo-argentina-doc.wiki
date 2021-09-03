@@ -14,6 +14,10 @@ Luego se matan esos procesos y se libera el espacio. XXXX es el id del proceso:
 sudo kill -9 XXXX
 ```
 
+## Error OSError: [Errno 12] Cannot allocate memory
+
+Inidica ausencia de memoria RAM y suele saltar al generar un reporte en PDF. Por lo general conviene investigar que proceso está consumiendo RAM (procesos duplicados, etc). Una solución frecuente suele ser reiniciar el servidor de Odoo, e incluso el servidor VPS. Si el problema persiste, vamos a necesitar solicitar un aumento de memoria RAM.
+
 ## Odoo no levanta al instalar (importError: No module named)
 
 Si al ejecutar `sudo -Hu odoo ./odoo-bin` para probar el sistema recién instalado obtenemos el siguiente error:
