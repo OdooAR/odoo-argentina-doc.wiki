@@ -54,11 +54,25 @@ sudo apt-get install -y node-less
 
 ### Instalación de WkHTML2PDF
 
+#### En Ubuntu
+
 ```
 sudo apt-get install xfonts-75dpi
 sudo wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.bionic_amd64.deb
 sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
 sudo apt install -f
+```
+
+#### En Debian
+
+```
+### Debian 10 / 11 ###
+wget https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6-1/wkhtmltox_0.12.6-1.buster_amd64.deb
+sudo apt install ./wkhtmltox_0.12.6-1.buster_amd64.deb
+
+### Debian 9 ###
+wget https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6-1/wkhtmltox_0.12.6-1.stretch_amd64.deb
+sudo apt install ./wkhtmltox_0.12.6-1.stretch_amd64.deb
 ```
 
 ## PostgreSQL
