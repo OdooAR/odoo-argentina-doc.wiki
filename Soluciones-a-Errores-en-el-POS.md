@@ -1,0 +1,5 @@
+# Soluciones a Errores en el POS
+
+## Uncaught Error: QuotaExceededError
+
+Generalmente se presenta en el POS de forma aleatoria y muchas veces con el mensaje `QuotaExceededError: The quota has been exceeded`. Se refiere a un problema con el localStorage el navegador y no con Odoo en sí. El POS almacena datos de forma offline con dicho objeto y dicho objeto tiene un límite de aproximadamente 5mb en Firefox o Chrome, lo cual es insuficiente si la base tiene productos con imágenes pesadas o se sacan muchos tickets en una sola sesión. La solución es aumentar el tamaño del Quota en el navegador, para eso nos dirigimos a `about:config`, aceptamos los riesgos y le damos a continuar. Buscamos la propiedad `dom.storage.default_quota`, que muy probablemente por defecto esté en `5120`, y la aumentamos a otro número, por ejemplo `51200`. De esa manera dispondremos de mucho más espacio Offline para el POS.
