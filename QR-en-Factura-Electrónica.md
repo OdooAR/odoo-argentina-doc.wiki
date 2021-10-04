@@ -19,7 +19,11 @@ Para agregar el reporte ir a modo desarrollador, menu ajustes, tecnico, informes
 
 ## Para Localización de Moldeo Interactive [sólo Odoo 13 en adelante]
 
-Clonar el módulo [l10n_ar_fe_qr](https://github.com/ctmil/l10n_ar_fe_qr) en la carpeta de Addons de terceros, con la branch correspondiente a la versión. Instalar el módulo normalmente. 
+Clonar el módulo [l10n_ar_fe_qr](https://github.com/ctmil/l10n_ar_fe_qr) en la carpeta de Addons de terceros, con la branch correspondiente a la versión. Instalar el módulo normalmente.
+
+## Para Localización de Codize-Exemax [Odoo 14 en adelante]
+
+El QR ya viene implementado en la factura electrónica, no debe realizarse ningún paso extra.
 
 ## Para otras Localizaciones [menor a Odoo 13]
 
