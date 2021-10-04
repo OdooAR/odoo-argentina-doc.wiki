@@ -1,5 +1,15 @@
 # Factura Electrónica AFIP
 
+## Localización Codize-Exemax [odoo 14+]
+
+Instalar y configurar el paquete `l10n_ar` que viene en Odoo.
+
+Clonar los paquetes referentes a la localización Argentina en la carpeta de addons de terceros:
+
+```sudo git clone https://github.com/codize-app/odoo-argentina/ -b 14.0```
+
+Seguir las instrucciones del README (suelen usarse las dependencias típicas de python, no tiene dependencias de OCA ni externas)
+
 ## Localización Moldeo Interactive [odoo 13+]
 
 ### Localización
