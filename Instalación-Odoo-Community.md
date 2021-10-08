@@ -20,7 +20,7 @@ sudo apt-get install -y python3 python3-pip
 sudo apt-get install -y libxml2-dev libxslt1-dev zlib1g-dev libsasl2-dev libldap2-dev libssl-dev python-dev python3-dev build-essential libffi-dev zlib1g-dev python-pip gcc git
 ```
 
-#### En Ubuntu 20 / Debian 10 | 11 - Odoo 14
+#### En Ubuntu 20 / Debian 10 | 11 - Odoo 14 | 15
 
 ```
 sudo apt-get install git python3 python3-pip build-essential wget python3-dev python3-venv python3-wheel libxslt-dev libzip-dev libldap2-dev swig libsasl2-dev python3-setuptools node-less libjpeg-dev gdebi gcc
@@ -34,7 +34,7 @@ sudo apt-get install git python3 python3-pip build-essential wget python3-dev py
 sudo apt-get install -y python-pypdf2 python-dateutil python-feedparser python-ldap python-libxslt1 python-lxml python-mako python-openid python-psycopg2 python-babel python-pychart python-pydot python-pyparsing python-reportlab python-simplejson python-tz python-vatnumber python-vobject python-webdav python-werkzeug python-xlwt python-yaml python-zsi python-docutils python-psutil python-mock python-unittest2 python-jinja2 python-decorator python-requests python-passlib python-pil
 ```
 
-#### En Ubuntu 20 / Debian 10 | 11 - Odoo 14
+#### En Ubuntu 20 / Debian 10 | 11 - Odoo 14 | 15
 
 ```
 sudo apt-get install libpq-dev python-dev libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev libffi-dev
