@@ -23,7 +23,7 @@ sudo apt-get install -y libxml2-dev libxslt1-dev zlib1g-dev libsasl2-dev libldap
 #### En Ubuntu 20 / Debian 10 | 11 - Odoo 14
 
 ```
-sudo apt-get install git python3 python3-pip build-essential wget python3-dev python3-venv python3-wheel libxslt-dev libzip-dev libldap2-dev swig libsasl2-dev python3-setuptools node-less libjpeg-dev gdebi gcc git
+sudo apt-get install git python3 python3-pip build-essential wget python3-dev python3-venv python3-wheel libxslt-dev libzip-dev libldap2-dev swig libsasl2-dev python3-setuptools node-less libjpeg-dev gdebi gcc
 ```
 
 ### Instalación Dependencias de Python
