@@ -137,3 +137,43 @@ logfile = /var/log/odoo/odoo.log
 sudo chown odoo: /etc/odoo.conf
 sudo chmod 640 /etc/odoo.conf
 ```
+
+## Creación de un Servicio para Odoo
+
+```
+sudo nano /etc/systemd/system/odoo.service
+```
+
+Agregamos el siguiente contenido:
+
+```
+[Unit]
+  Description=Odoo
+  Documentation=http://www.odoo.com
+  [Service]
+  # Ubuntu/Debian convention:
+  Type=simple
+  User=odoo
+  ExecStart=/opt/odoo/odoo-bin -c /etc/odoo.conf
+  [Install]
+  WantedBy=default.target
+```
+
+Cambiamos los permisos:
+
+```
+sudo chmod 755 /etc/systemd/system/odoo.service
+sudo chown root: /etc/systemd/system/odoo.service
+```
+
+Reiniciamos el Servicio:
+
+```
+sudo systemctl start odoo.service
+```
+
+Para habilitar el servicio así puede iniciarse en caso de reinicio del sistema:
+
+```
+sudo systemctl enable odoo.service
+```
