@@ -37,7 +37,7 @@ sudo apt-get install -y python-pypdf2 python-dateutil python-feedparser python-l
 #### En Ubuntu 20 / Debian 10 | 11 - Odoo 14 | 15
 
 ```
-sudo apt-get install libpq-dev python-dev libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev libffi-dev
+sudo apt-get install libpq-dev python-dev libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev libffi-dev libssl-dev
 ```
 
 ### Instalación Dependencias PIP
