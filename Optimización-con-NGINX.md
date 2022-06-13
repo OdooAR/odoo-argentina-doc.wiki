@@ -47,7 +47,7 @@ sudo service nginx reload
 ## Optimización con GZIP
 
 ```
-cd /etc/nginx/nginx.conf
+sudo nano /etc/nginx/nginx.conf
 ```
 
 Editar el archivo dentro del fragmento `http`:
