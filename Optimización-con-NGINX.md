@@ -29,7 +29,7 @@ server {
     proxy_set_header X-Forwarded-Proto https;
   }
   location /longpolling {
-    proxy_pass http://127.0.0.1:8072/;
+    proxy_pass http://127.0.0.1:8072;
   }
 }
 ```
