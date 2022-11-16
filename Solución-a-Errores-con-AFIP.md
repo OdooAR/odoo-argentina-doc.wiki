@@ -32,3 +32,31 @@ Could not connect. This is the what we received: AttributeError: 'bytes' object 
 
 Este es un error de sistemas y está relacionado con el paquete pyafipws y su instalación. La solución requiere conocimientos básicos en Python. Nos vamos a dirigir a la ruta donde se instaló el paquete y editamos el archivo `wsaa.py`. Debemos buscar cada función `write` y agregarle un `encode('utf-8')`. Por ejemplo en lugar de esto: `f.write(bio.read())` debe quedar asi: `f.write(bio.encode('utf-8').read())`
 Reiniciamos el servidor de Odoo.
+
+## generationTime posee formato o dato inválido
+
+Este error ocurre en instalaciones OnPremise Enterprise cuando el servidor no tiene sincronizado el reloj interno. Ocurre al hacer un test desde ajustes de los certificados. El mesaje suele ser el siguiente:
+
+```
+* wsfe: Conexión fallida. generationTime posee formato o dato inválido (ej: en el futuro o más de 24 horas de antigüedad)
+```
+
+Se resuelve ingresando al servidor y ejecutando el siguiente comando:
+
+```
+sudo timedatectl set-ntp on
+```
+
+Al ejecutar ```timedatectl``` tiene que devolver el siguiente mensaje:
+
+```
+Local time: mié 2022-11-16 18:16:29 -03
+Universal time: mié 2022-11-16 21:16:29 UTC
+RTC time: mié 2022-11-16 21:16:30
+Time zone: America/Argentina/Buenos_Aires (-03, -0300)
+System clock synchronized: yes
+NTP service: active
+RTC in local TZ: no
+```
+
+Revisar principalmente que ```System clock synchronized``` diga yes, si dice no seguirá mal. Al reiniciar el service de Odoo se debería poder ejecutar el test perfectamente. Recordar tener la Zona horaria bien configurada.
