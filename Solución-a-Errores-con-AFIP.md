@@ -60,3 +60,32 @@ RTC in local TZ: no
 ```
 
 Revisar principalmente que ```System clock synchronized``` diga yes, si dice no seguirá mal. Al reiniciar el service de Odoo se debería poder ejecutar el test perfectamente. Recordar tener la Zona horaria bien configurada.
+
+## ValueError: Cannot set verify_mode to CERT_NONE when check_hostname is enabled
+
+En algunos request como puede ser el padrón o una instalación sobre un entorno Python moderno, la versión de http2lib verifica que la conexión sea segura mediante SSL. En caso de que no lo sea nos dirá lo siguiente:
+
+```
+No se puede conectar. Esto es lo que recibimos: ValueError: Cannot set verify_mode to CERT_NONE when check_hostname is enabled
+```
+
+La solución más inteligente es instalando un dominio con certificado SSL. Sin embargo, si se desea saltear la verificación, deberemos dirigirnos al directorio donde se encuentra instalado http2lib, generalmente:
+
+```
+/usr/local/lib/python3.9/dist-packages/httplib2
+```
+
+Cambiar python3.9 por lo que corresponda. Vamos a editar el archivo __init__.py, buscaremos la función _build_ssl_context y dentro de ellas una de las primeras líneas:
+
+```
+context.verify_mode = ssl.CERT_NONE if disable_ssl_certificate_validation else ssl.CERT_REQUIRED
+```
+
+Vamos a comentar dicha línea y debajo de la misma agregaremos lo siguiente:
+
+```
+context.check_hostname = False
+context.verify_mode = ssl.CERT_NONE
+```
+
+Guardamos el archivo, reiniciamos el service, y ya podremos utilizarlo sin dicho error.
