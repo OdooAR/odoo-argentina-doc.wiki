@@ -69,7 +69,7 @@ En algunos request como puede ser el padrón o una instalación sobre un entorno
 No se puede conectar. Esto es lo que recibimos: ValueError: Cannot set verify_mode to CERT_NONE when check_hostname is enabled
 ```
 
-La solución más inteligente es instalando un dominio con certificado SSL. Sin embargo, si se desea saltear la verificación, deberemos dirigirnos al directorio donde se encuentra instalado http2lib, generalmente:
+Este error ocurre al utilizar la rama py3k de pyafipws en sistemas actuales, se recomienda utilizar la rama main. Sin embargo, si se desea saltear la verificación, deberemos dirigirnos al directorio donde se encuentra instalado http2lib, generalmente:
 
 ```
 /usr/local/lib/python3.9/dist-packages/httplib2
