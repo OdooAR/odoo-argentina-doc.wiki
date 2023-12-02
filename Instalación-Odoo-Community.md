@@ -70,6 +70,9 @@ sudo apt install -f
 #### En Debian
 
 ```
+### Debian 11 ###
+sudo apt-get -y install wkhtmltopdf
+
 ### Debian 10 / 11 ###
 wget https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6-1/wkhtmltox_0.12.6-1.buster_amd64.deb
 sudo apt install ./wkhtmltox_0.12.6-1.buster_amd64.deb
