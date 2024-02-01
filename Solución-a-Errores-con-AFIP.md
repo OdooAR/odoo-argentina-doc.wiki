@@ -61,6 +61,10 @@ RTC in local TZ: no
 
 Revisar principalmente que ```System clock synchronized``` diga yes, si dice no seguirá mal. Al reiniciar el service de Odoo se debería poder ejecutar el test perfectamente. Recordar tener la Zona horaria bien configurada.
 
+## raise AttributeError('No elements found')
+
+Ocurre cuando está caído AFIP. Solo se puede esperar o intentar comunicarse con el servicio de AFIP.
+
 ## ValueError: Cannot set verify_mode to CERT_NONE when check_hostname is enabled
 
 En algunos request como puede ser el padrón o una instalación sobre un entorno Python moderno, la versión de http2lib verifica que la conexión sea segura mediante SSL. En caso de que no lo sea nos dirá lo siguiente:
