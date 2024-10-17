@@ -94,7 +94,7 @@ Se debe a que una acción planificada está ejecutándose al mismo tiempo. Lo id
 Al imprimir un reporte en una instalación nueva de Odoo no sale el header y en la consola veremos este mensaje:
 
 ```
-[The server is busy right now, module operations are not possible at this time, please try again later. ](wkhtmltopdf: The switch --header-spacing, is not support using unpatched qt, and will be ignored.The switch --header-html, is not support using unpatched qt, and will be ignored.)
+wkhtmltopdf: The switch --header-spacing, is not support using unpatched qt, and will be ignored.The switch --header-html, is not support using unpatched qt, and will be ignored.
 ```
 
 Se debe a una incompatibilidad en la versión instalada de WKHTML2PDF en un servidor Debian, posiblemente al ser instalado mediante el gestor de repositorio (APT-GET). Para resolverlo simplemente lo instalaremos desde el paquete:
