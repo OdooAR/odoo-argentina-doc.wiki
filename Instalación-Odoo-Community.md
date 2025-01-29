@@ -78,7 +78,7 @@ sudo apt install -f
 #### En Debian
 
 ```
-### Debian 11 ###
+### Debian 12 ###
 sudo apt-get -y install wkhtmltopdf
 
 ### Debian 10 / 11 ###
