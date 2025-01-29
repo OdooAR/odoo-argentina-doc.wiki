@@ -42,6 +42,14 @@ sudo apt-get install libpq-dev python-dev libxml2-dev libxslt1-dev libldap2-dev 
 
 ### Instalación Dependencias PIP
 
+Desde Python 3.11 si no se desea usar Python Env (modificar version de Python a la instalada):
+
+```
+sudo mv /usr/lib/python3.11/EXTERNALLY-MANAGED /usr/lib/python3.11/EXTERNALLY-MANAGED.old
+```
+
+Instalación de dependencias PIP
+
 ```
 sudo pip3 install PyPDF2 Werkzeug==0.11.15 python-dateutil reportlab psycopg2-binary
 ```
