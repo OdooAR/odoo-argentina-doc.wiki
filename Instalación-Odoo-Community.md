@@ -131,7 +131,7 @@ sudo chown odoo:root /var/log/odoo
 sudo cp /opt/odoo/debian/odoo.conf /etc/odoo.conf
 ```
 
-Editar el Archivo `/etc/odoo.conf`:
+Editar el Archivo `/etc/odoo.conf`, para un entorno Dev:
 
 ```
 [options]
@@ -139,10 +139,29 @@ Editar el Archivo `/etc/odoo.conf`:
 ; admin_passwd = admin
 db_host = False
 db_port = False
-db_user = False
+db_user = odoo
 db_password = False
+db_maxconn = 64
+db_sslmode = prefer
+db_template = template0
 addons_path = /opt/odoo/addons
-logfile = /var/log/odoo/odoo.log
+limit_request = 8192
+limit_time_cpu = 60000
+limit_time_real = 120000
+limit_time_real_cron = -1
+http_enable = True
+http_port = 8069
+max_cron_threads = 2
+osv_memory_age_limit = False
+osv_memory_count_limit = False
+list_db = True
+log_db = False
+log_db_level = warning
+log_handler = :INFO
+log_level = info
+default_productivity_apps = True
+proxy_mode = False
+workers = 0
 ```
 
 ```
