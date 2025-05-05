@@ -159,6 +159,7 @@ log_db = False
 log_db_level = warning
 log_handler = :INFO
 log_level = info
+logfile = /var/log/odoo/odoo-server.log
 default_productivity_apps = True
 proxy_mode = False
 workers = 0
